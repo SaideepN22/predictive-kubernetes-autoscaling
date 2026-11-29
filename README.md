@@ -15,8 +15,6 @@ monitoring/   Prometheus monitoring configuration
 kubernetes/   Kubernetes-related resources
 reports/      Project reports and results
 screenshots/  Project screenshots
-
-
 ```
 
 ## Components
