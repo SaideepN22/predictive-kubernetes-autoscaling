@@ -25,6 +25,10 @@ screenshots/  Project screenshots
 - Kubernetes deployment and service manifests.
 - Locust scripts for generating test traffic.
 
+## System Architecture
+
+![Predictive Kubernetes Autoscaling Architecture](images/System%20Architecture.png)
+
 ## Local Flask App
 
 Run from the repository root:
@@ -91,6 +95,3 @@ The Deployment image and runtime environment must be configured for your own ima
 - The local SQLite database is excluded from Git.
 - Use Kubernetes Secrets or another secret-management mechanism for deployment credentials.
 
-## System Architecture
-
-![Predictive Kubernetes Autoscaling Architecture](images/System%20Architecture.png)
