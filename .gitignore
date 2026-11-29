@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.bak
+.pytest_cache/
+venv/
+.venv/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Local database
+app/students.db
+*.sqlite
+*.sqlite3
+
+# Generated model and forecast outputs
+prediction/*.png
+scaler/prediction_metrics.prom
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

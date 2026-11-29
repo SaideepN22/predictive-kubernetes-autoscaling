@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: student-app-deployment
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: student-app
+
+  template:
+    metadata:
+      labels:
+        app: student-app
+
+    spec:
+      containers:
+      - name: student-app
+        image: saideepn22/student-app:v3
+
+        env:
+        - name: FLASK_SECRET_KEY
+          valueFrom:
+            secretKeyRef:
+              name: student-app-secrets
+              key: FLASK_SECRET_KEY
+        - name: APP_USERNAME
+          valueFrom:
+            secretKeyRef:
+              name: student-app-secrets
+              key: APP_USERNAME
+        - name: APP_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: student-app-secrets
+              key: APP_PASSWORD
+
+        ports:
+        - containerPort: 10000
