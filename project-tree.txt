@@ -1,3 +1,4 @@
+"images/Student-app-monitor \342\206\222 2 UP.png"
 .gitignore
 README.md
 app/Dockerfile
@@ -11,6 +12,31 @@ app/templates/edit.html
 app/templates/index.html
 app/templates/login.html
 app/templates/profile.html
+images/ARIMA Model 500.png
+images/ARIMA Model.png
+images/LSTM Model 500.png
+images/LSTM Model.png
+images/Locust.png
+images/Prophet Model 500.png
+images/Prophet Model.png
+images/System Architecture.png
+images/arima_forecast.png
+images/arima_forecast_500.png
+images/final_lstm_train.png
+images/flask_http_request_total - query results.png
+images/forecast table.png
+images/grafana-login.png
+images/kubectl-db.png
+images/kubectl-ds.png
+images/kubectl-pods.png
+images/lstm_forecast.png
+images/lstm_forecast_500.png
+images/predictor.png
+images/prophet_forecast.png
+images/prophet_forecast_500.png
+images/scaling down.png
+images/scaling up.png
+images/traffic-db.png
 models/lstm_model.keras
 monitoring/prometheus/student-app-servicemonitor.yaml
 prediction/arima_model.py

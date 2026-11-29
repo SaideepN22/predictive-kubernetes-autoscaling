@@ -92,3 +92,7 @@ The Deployment image and runtime environment must be configured for your own ima
 - Do not commit passwords, secret keys, `.env` files, or real student information.
 - The local SQLite database is excluded from Git.
 - Use Kubernetes Secrets or another secret-management mechanism for deployment credentials.
+
+## System Architecture
+
+![Predictive Kubernetes Autoscaling Architecture](images/System%20Architecture.png)
